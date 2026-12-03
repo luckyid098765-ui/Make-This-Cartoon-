@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI Master</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_history">History</string>
+    <string name="nav_config">API Config</string>
+    <string name="prompt_label">Describe the video you want to create</string>
+    <string name="prompt_hint">e.g. Anamorphic drone shot gliding through a bioluminescent rainforest at dawn, volumetric mist, 4K cinema</string>
+    <string name="btn_generate_video">Generate Video</string>
+    <string name="btn_generating_video">Generating Video...</string>
+    <string name="btn_download_video">Download MP4</string>
+    <string name="btn_retry_generation">Retry Generation</string>
+    <string name="btn_resume_generation">Resume Job</string>
+    <string name="btn_pause_generation">Pause</string>
+    <string name="btn_test_connection">Test Connectivity</string>
+    <string name="btn_save_config">Save Configuration</string>
+    <string name="btn_open_video">Open Video</string>
+</resources>

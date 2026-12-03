@@ -1,0 +1,6 @@
+{
+  "name": "AI Master",
+  "description": "Professional AI Video Generator with real backend video generation API integration, live job status polling, Media3 preview playback, and one-click download.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
